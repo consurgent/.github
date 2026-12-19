@@ -4,7 +4,7 @@ We build software that people can run on their own terms.
 
 ### [IkeaHT](https://github.com/consurgent/IkeaHT)
 
-IkeaHT is a header-only C++20 hash map and set for building indexes and grouping large datasets in parallel.
+IkeaHT is a header-only C++20 hash map and set for data-intensive applications.
 
 In our NYC taxi benchmark, IkeaHT took **5.8 ms to group 2.5 million trips** by pickup zone, drop-off zone and hour. Boost’s concurrent flat map took **36.9 ms**. Both used eight workers on a Ryzen 9700X, and the timings include writing all 935,538 counts.
 
